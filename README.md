@@ -1,16 +1,31 @@
-## Hi there 👋
+# Vinayak Tyagi
 
-<!--
-**vinayaktyagi10/vinayaktyagi10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps Intern · B.Tech CSE @ Manipal University Jaipur · 2nd Year
 
-Here are some ideas to get you started:
+Building things at the intersection of systems programming, infrastructure, and security research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Currently**
+- Contributing to [EventHorizon](https://github.com/honeynet/EventHorizon) — open source IoT tarpit framework (GSoC 2026 applicant)
+- DevOps Intern @ MUJ Software Development Centre — CI/CD, Docker, SSO infrastructure
+
+**Languages**
+`C` `Python` `Go` `C++` `Java`
+
+**Stack**
+`Docker` `Prometheus` `Grafana` `Linux` `Neovim` `GitHub Actions`
+
+---
+
+**Projects**
+
+[DevLog](https://github.com/vinayaktyagi10/devlog) — AI-powered code review CLI with local LLM integration and semantic search
+
+[BrokeBuddy](https://github.com/vinayaktyagi10/brokebuddy) — Hackathon finalist finance advisor with Prophet forecasting · FastAPI · Llama 3
+
+[Kuro](https://github.com/vinayaktyagi10/kuro) — Terminal AI assistant for developer workflows · Mistral · Ollama
+
+---
+
+[LinkedIn](https://linkedin.com/in/vinayaktyagi10)
